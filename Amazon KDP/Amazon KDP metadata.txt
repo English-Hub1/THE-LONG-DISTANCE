@@ -1,0 +1,96 @@
+================================================================================
+                     AMAZON KDP PUBLISHING METADATA
+================================================================================
+
+BOOK DETAILS
+--------------------------------------------------------------------------------
+Book Title:           The Long Distance
+Subtitle:             A Novel
+Series:               Standalone (First Edition)
+Edition Number:       1 (First Edition)
+Language:             English
+Primary Author:       Walusimbi Leon
+Contributors:         None
+
+BOOK DESCRIPTION (KDP STOREFRONT HTML / TEXT)
+--------------------------------------------------------------------------------
+It starts at one in the morning as a throwaway joke inside an online voice chat room: Chloe Miller, an exhausted graphic design student in Ohio, proposes a marriage of convenience to "O," the quiet stranger with a crescent moon avatar who almost never speaks.
+
+He accepts—on one non-negotiable condition: never lie to him.
+
+Behind the screen in Doha, Qatar, Omar Al-Jamil is heir to a vast real estate empire, guarded by marble walls, family duty, and six years of silence after his mother's death. Across ten time zones and two radically different worlds, a playful midnight pact turns into late-night video calls, a secret flight across the Atlantic, and a reckoning that forces fathers, siblings, and friends alike to confront the walls they have built to protect themselves.
+
+Spanning Columbus, Doha, Istanbul, and Kochi, The Long Distance is an intimate, clear-eyed novel about pride, class, forgiveness, and the courage it takes to step out of borrowed expectations and build a life that is truly your own.
+
+PUBLISHING RIGHTS & NON-AFFILIATION
+--------------------------------------------------------------------------------
+Publishing Rights:    I own the copyright and I hold the necessary publishing rights.
+License Notice:       Creative Commons Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)
+Copyright Holder:     Walusimbi Leon (© 2026)
+Non-Affiliation:      Independent work of fiction. Not affiliated with, authorized,
+                      sponsored, or endorsed by any real-world person, organization,
+                      institution, platform, or any characters mentioned in the book.
+Explicit Content:     No (No sexually explicit imagery; suitable for general adult & new adult fiction)
+Primary Reading Age:  18+ (Adult / New Adult Contemporary Fiction)
+
+CATEGORIES (AMAZON KDP BISAC)
+--------------------------------------------------------------------------------
+Primary Category:     FICTION / Romance / Contemporary
+Secondary Category:   FICTION / Literary
+Additional Category:  FICTION / Cultural Heritage
+
+SEARCH KEYWORDS (7 KDP KEYWORD SLOTS)
+--------------------------------------------------------------------------------
+1. cross cultural romance novel contemporary
+2. long distance online love story fiction
+3. middle east america multicultural romance
+4. Doha Qatar Ohio family drama fiction
+5. coming of age architecture design romance
+6. emotional character driven contemporary fiction
+7. billionaires heir humble artist romance
+
+WORD COUNT & STRUCTURE
+--------------------------------------------------------------------------------
+Total Story Words:    82,191 words
+Total Manuscript:     83,125 words (including Front & Back Matter)
+Structure:            6 Parts, 21 Chapters (including Epilogue), Front & Back Matter
+
+KINDLE EBOOK SPECIFICATIONS (Amazon KDP/eBook/)
+--------------------------------------------------------------------------------
+Manuscript File:      Amazon KDP/eBook/The Long Distance.epub
+Cover File:           Amazon KDP/eBook/Marketing cover.jpg
+Cover Embedded:       Yes (Marketing cover.jpg is embedded inside the EPUB as cover-image)
+DRM Setting:          No (Per CC BY-ND 4.0 license)
+
+PAPERBACK SPECIFICATIONS (Amazon KDP/paperback/)
+--------------------------------------------------------------------------------
+Interior File:        Amazon KDP/paperback/The Long Distance.pdf
+Interior Cover Rule:  Marketing cover excluded from Interior PDF (per KDP guidelines)
+Trim Size:            6 x 9 in (152.4 x 228.6 mm)
+Ink & Paper Type:     Black & white interior with cream paper
+Interior Page Count:  252 pages (strictly below 828-page KDP limit)
+Margins:              Mirrored KDP Standard — Inside (Gutter): 0.75 in | Outside: 0.625 in
+                      Top: 0.75 in | Bottom: 0.75 in
+Bleed Settings:       No Bleed (Interior PDF)
+
+Full-Wrap Cover File: Amazon KDP/paperback/The Long Distance - Full Wrap Cover.pdf
+Cover Finish:         Matte (Recommended) or Glossy
+Spine Width:          0.6300 in (16.00 mm) — calculated for 252 cream pages
+Full-Wrap Dimensions: 12.8800 x 9.2500 in (327.15 x 234.95 mm)
+                      Includes 0.125 in (3.175 mm) outer bleed on all sides
+Back Cover Barcode:   Clear unobstructed blank space reserved at bottom-right of back cover
+                      for Amazon KDP automated ISBN barcode placement
+
+TERRITORIES & DISTRIBUTION
+--------------------------------------------------------------------------------
+Territories:          All territories (worldwide rights)
+Primary Marketplace:  Amazon.com
+Expanded Distribution: Eligible
+
+AUTHOR LINKS
+--------------------------------------------------------------------------------
+Author:               Walusimbi Leon (Author · Developer · Founder, SGSS)
+Amazon Author Page:   amazon.com/author/walusimbileon
+GitHub:               github.com/Walusimbi-Leon
+LinkedIn:             linkedin.com/in/walusimbileon
+Community Discord:    discord.gg/sRdgEJmDwp

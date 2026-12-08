@@ -1,0 +1,6 @@
+{
+  "name": "The Long Distance — Walusimbi Leon",
+  "description": "Expanded First Edition manuscript (83,000+ words), marketing cover, front and back matter, and interactive literary reader for The Long Distance by Walusimbi Leon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
